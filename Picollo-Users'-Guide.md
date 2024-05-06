@@ -11,7 +11,7 @@ To install Picollo and run it in a considered environment, you should follow the
 
 If you are installing on linux follow the steps:
 1. Create a systemd unit file for your service. Create this file in the /etc/systemd/system/ directory. Let's name it picollo.service with the following code (**remember replace the User entry by a service user name**):
-
+```plaintext
 [Unit]
 Description=Picollo Service
 After=network.target
