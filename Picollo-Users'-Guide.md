@@ -51,7 +51,7 @@ If you are installing on **Windows** follow the steps:
 ```plaintext
 picollo.exe install
 ```
-3. To make an automatic restart service open the Services management console:
+3. Make an automatic restart service, opening the Services management console:
 * Press Win + R to open the Run dialog.
 * Type services.msc and press Enter.
 4. Find your service in the list of services, "**Picollo Node Service**".
