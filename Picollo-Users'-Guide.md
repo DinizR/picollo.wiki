@@ -8,7 +8,32 @@ To install Picollo and run it in a considered environment, you should follow the
 4. Install the JRE.
 
 If you are installing on linux follow the steps:
+1. Create a systemd unit file for your service. Create this file in the /etc/systemd/system/ directory. Let's name it picollo.service with the following code:
 
+`[Unit]
+Description=Picollo Service
+After=network.target
+
+[Service]
+User=your_username
+WorkingDirectory=/opt/picollo-node
+ExecStart=/opt/picollo-node/bin/start.sh
+ExecStop=/opt/picollo-node/bin/stop.sh
+SuccessExitStatus=143
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target
+`
+2. Reload systemd: 
+`sudo systemctl daemon-reload`
+3. Start the service:
+`sudo systemctl start picollo`
+4. Enable the service to start automatically:
+`sudo systemctl enable picollo`
+5. Check the status:
+`sudo systemctl status picollo`
 
 If you are installing on Windows follow the steps: 
 
