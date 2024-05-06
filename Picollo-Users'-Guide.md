@@ -31,15 +31,19 @@ WantedBy=multi-user.target
 2. Reload systemd: 
 
 `sudo systemctl daemon-reload`
+
 3. Start the service:
 
 `sudo systemctl start picollo`
+
 4. Enable the service to start automatically:
 
 `sudo systemctl enable picollo`
+
 5. Check the status:
 
 `sudo systemctl status picollo`
+
 
 
 
