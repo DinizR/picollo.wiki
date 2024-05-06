@@ -46,5 +46,18 @@ sudo systemctl status picollo`
 
 If you are installing on Windows follow the steps: 
 
-
-
+1. Go to the **\Program Files\Picollo-Node\bin** directory
+2. Execute the following command to install Picollo as a service:
+```plaintext
+picollo.exe install
+```
+3. To make an automatic restart service open the Services management console:
+```plaintext
+Press Win + R to open the Run dialog.
+Type services.msc and press Enter.
+```
+4. Find your service in the list of services, "**Picollo Node Service**".
+5. Right-click on your service and select Properties.
+6. In the Properties window, go to the "**General**" tab.
+7. In the "**Startup type**" dropdown menu, select "**Automatic**".
+8. Click **Apply** and then **OK** to save the changes.
